@@ -9,7 +9,8 @@ Z-Stack中的`Documents\API\Z-Stack ZNP Interface Specification.pdf`是ZNP固件
 
 ## 参数
 ### 引脚
-![image](https://user-images.githubusercontent.com/78364027/233962054-44d89abf-c91a-419b-bcc3-cd70ccc7bc88.png)
+![image](https://user-images.githubusercontent.com/78364027/233995187-0e10e62c-f02d-4999-8456-2b77ebd15759.png)
+
 ### 串口
 ![image](https://user-images.githubusercontent.com/78364027/233962137-9f1ac1da-2433-45dc-9930-7dcbc77201d9.png)
 
